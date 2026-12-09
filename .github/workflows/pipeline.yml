@@ -278,3 +278,41 @@ jobs:
           PY
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
+
+      # 采集和导出可以成功，但模型阶段可能被流水线内部的容错捕获。
+      # 在提交之后标记失败：保留原始积压和诊断记录，再由 GitHub 主动发告警。
+      - name: 检查本轮实际产出（异常时触发告警）
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          runs = Path("data/runs.jsonl")
+          try:
+              last = next(line for line in reversed(runs.read_text(encoding="utf-8").splitlines()) if line.strip())
+              stats = json.loads(last)["stats"]
+          except (OSError, StopIteration, ValueError, KeyError):
+              raise SystemExit("::error::未能读取本轮流水线记录")
+
+          problems = []
+          if not stats.get("raw", 0):
+              problems.append("所有采集通道均无产出")
+          if stats.get("stage_errors"):
+              problems.append("流水线阶段执行异常（见运行摘要）")
+          for key, label in (("prescreen", "预筛"), ("extract", "事件抽取")):
+              stage = stats.get(key) or {}
+              count = stage.get("input", 0)
+              if count and stage.get("error", 0) >= count:
+                  problems.append(f"{label}全量失败（{count} 条）")
+          error = (stats.get("insight") or {}).get("error")
+          if error:
+              if "insufficient_balance" in str(error).lower() or "insufficient balance" in str(error).lower():
+                  problems.append("周报生成失败：DeepSeek API 余额不足（HTTP 402）")
+              else:
+                  problems.append("周报生成失败（见运行摘要）")
+
+          for problem in problems:
+              print(f"::error::{problem}", flush=True)
+          raise SystemExit(bool(problems))
+          PY
