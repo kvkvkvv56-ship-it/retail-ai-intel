@@ -306,7 +306,7 @@ jobs:
               if count and stage.get("error", 0) >= count:
                   problems.append(f"{label}全量失败（{count} 条）")
           error = (stats.get("insight") or {}).get("error")
-          if error:
+          if error and "无事件，跳过" not in str(error):
               if "insufficient_balance" in str(error).lower() or "insufficient balance" in str(error).lower():
                   problems.append("周报生成失败：DeepSeek API 余额不足（HTTP 402）")
               else:
