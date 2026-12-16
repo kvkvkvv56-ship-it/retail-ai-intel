@@ -3350,3 +3350,25 @@
 {"from_event": "EV-d7f5d2a8", "to_event": "EV-36897c09", "relation": "same_actor_track", "basis": "同为 meituan 的动作，时间相邻（2026-12-13 → 2026-12-14）", "created_by": "rule"}
 {"from_event": "EV-f1089a96", "to_event": "EV-eee3528f", "relation": "same_actor_track", "basis": "同为 jd 的动作，时间相邻（2026-10-19 → 2026-10-20）", "created_by": "rule"}
 {"from_event": "EV-eee3528f", "to_event": "EV-48985309", "relation": "same_actor_track", "basis": "同为 jd 的动作，时间相邻（2026-10-20 → 2026-10-21）", "created_by": "rule"}
+{"from_event": "EV-2517c8a0", "to_event": "EV-63cb2448", "relation": "follows", "basis": "1.4%占比是梁汝波在12月16日火山引擎FORCE大会上对同一批Tokens总量数据的补充说明，与ARR/Tokens披露同场同源。", "created_by": "llm"}
+{"from_event": "EV-cf471f55", "to_event": "EV-2517c8a0", "relation": "follows", "basis": "梁汝波对视频生成算力占比的回应是针对同日发布的Seedance视频生成模型的算力质疑。", "created_by": "llm"}
+{"from_event": "EV-dd8b8dc4", "to_event": "EV-0f1ceee0", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-14 → 2026-12-15）", "created_by": "rule"}
+{"from_event": "EV-0f1ceee0", "to_event": "EV-a8928b52", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-15 → 2026-12-15）", "created_by": "rule"}
+{"from_event": "EV-cbca0105", "to_event": "EV-2d1018cf", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-15 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-022288e6", "to_event": "EV-06777b94", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-10-27 → 2026-10-27）", "created_by": "rule"}
+{"from_event": "EV-06777b94", "to_event": "EV-0eeb0eba", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-10-27 → 2026-10-27）", "created_by": "rule"}
+{"from_event": "EV-016f51cf", "to_event": "EV-69067bc4", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-15 → 2026-12-15）", "created_by": "rule"}
+{"from_event": "EV-69067bc4", "to_event": "EV-a579e447", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-15 → 2026-12-15）", "created_by": "rule"}
+{"from_event": "EV-ed54ea83", "to_event": "EV-61837594", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-15 → 2026-12-15）", "created_by": "rule"}
+{"from_event": "EV-61837594", "to_event": "EV-4ef226aa", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-15 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-4ef226aa", "to_event": "EV-dd2b4d78", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-16 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-dd2b4d78", "to_event": "EV-4c05f07a", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-16 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-937b1bc4", "to_event": "EV-ca19fbdb", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-14）", "created_by": "rule"}
+{"from_event": "EV-ca19fbdb", "to_event": "EV-f8ef1b7a", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-14）", "created_by": "rule"}
+{"from_event": "EV-f8ef1b7a", "to_event": "EV-2cda8af8", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-15）", "created_by": "rule"}
+{"from_event": "EV-2cda8af8", "to_event": "EV-63cb2448", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-15 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-63cb2448", "to_event": "EV-cf471f55", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-16 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-cf471f55", "to_event": "EV-2517c8a0", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-16 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-8e7852a0", "to_event": "EV-d5e78e55", "relation": "same_actor_track", "basis": "同为 kuaishou 的动作，时间相邻（2026-08-19 → 2026-08-20）", "created_by": "rule"}
+{"from_event": "EV-d5e78e55", "to_event": "EV-07f55ca1", "relation": "same_actor_track", "basis": "同为 kuaishou 的动作，时间相邻（2026-08-20 → 2026-08-22）", "created_by": "rule"}
+{"from_event": "EV-88d4b661", "to_event": "EV-5c86fceb", "relation": "same_actor_track", "basis": "同为 kuaishou 的动作，时间相邻（2026-12-14 → 2026-12-16）", "created_by": "rule"}
