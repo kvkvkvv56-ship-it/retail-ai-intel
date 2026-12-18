@@ -3444,3 +3444,16 @@
 {"from_event": "EV-b39a08e7", "to_event": "EV-da773569", "relation": "same_actor_track", "basis": "同为 wechat 的动作，时间相邻（2026-11-18 → 2026-11-19）", "created_by": "rule"}
 {"from_event": "EV-86df8627", "to_event": "EV-67393bcf", "relation": "same_actor_track", "basis": "同为 meituan 的动作，时间相邻（2026-08-28 → 2026-09-01）", "created_by": "rule"}
 {"from_event": "EV-67393bcf", "to_event": "EV-95452110", "relation": "same_actor_track", "basis": "同为 meituan 的动作，时间相邻（2026-09-01 → 2026-09-15）", "created_by": "rule"}
+{"from_event": "EV-96d441ef", "to_event": "EV-44a1e658", "relation": "follows", "basis": "条目[2]为 12 月 16 日 Force 大会发布 Seedance 2.6，条目[5]为 12 月 18 日同系列 Force 大会 GenMedia 板块展示 Seedance 模型矩阵与客户生态，时间在后且围绕同一模型展开。", "created_by": "llm"}
+{"from_event": "EV-e0c9f221", "to_event": "EV-2da20c8e", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-16 → 2026-12-18）", "created_by": "rule"}
+{"from_event": "EV-eb606f6e", "to_event": "EV-7e14389f", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-16 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-7e14389f", "to_event": "EV-43f3e674", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-16 → 2026-12-17）", "created_by": "rule"}
+{"from_event": "EV-f8ef1b7a", "to_event": "EV-06e438dc", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-14）", "created_by": "rule"}
+{"from_event": "EV-06e438dc", "to_event": "EV-2cda8af8", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-15）", "created_by": "rule"}
+{"from_event": "EV-ce183e70", "to_event": "EV-44a1e658", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-16 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-44a1e658", "to_event": "EV-93c2935f", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-16 → 2026-12-17）", "created_by": "rule"}
+{"from_event": "EV-cf471f55", "to_event": "EV-e16c4807", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-17 → 2026-12-18）", "created_by": "rule"}
+{"from_event": "EV-e16c4807", "to_event": "EV-96d441ef", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-18 → 2026-12-18）", "created_by": "rule"}
+{"from_event": "EV-bf7765e0", "to_event": "EV-b39a08e7", "relation": "same_actor_track", "basis": "同为 wechat 的动作，时间相邻（2026-11-14 → 2026-11-18）", "created_by": "rule"}
+{"from_event": "EV-b39a08e7", "to_event": "EV-c25d99fe", "relation": "same_actor_track", "basis": "同为 wechat 的动作，时间相邻（2026-11-18 → 2026-11-18）", "created_by": "rule"}
+{"from_event": "EV-9515aaaf", "to_event": "EV-1a7fd1c8", "relation": "same_actor_track", "basis": "同为 meituan 的动作，时间相邻（2026-12-16 → 2026-12-18）", "created_by": "rule"}
