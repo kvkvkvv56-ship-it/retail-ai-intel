@@ -3482,3 +3482,16 @@
 {"from_event": "EV-51d4f825", "to_event": "EV-93c2935f", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-16 → 2026-12-17）", "created_by": "rule"}
 {"from_event": "EV-110d6bb9", "to_event": "EV-5c86fceb", "relation": "same_actor_track", "basis": "同为 kuaishou 的动作，时间相邻（2026-12-14 → 2026-12-16）", "created_by": "rule"}
 {"from_event": "EV-5c86fceb", "to_event": "EV-88d4b661", "relation": "same_actor_track", "basis": "同为 kuaishou 的动作，时间相邻（2026-12-16 → 2026-12-19）", "created_by": "rule"}
+{"from_event": "EV-6cbc73d5", "to_event": "EV-14b06f53", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-05-01 → 2026-05-06）", "created_by": "rule"}
+{"from_event": "EV-14b06f53", "to_event": "EV-21f8882c", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-05-06 → 2026-05-13）", "created_by": "rule"}
+{"from_event": "EV-2da20c8e", "to_event": "EV-dd5e76e0", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-18 → 2026-12-19）", "created_by": "rule"}
+{"from_event": "EV-dd5e76e0", "to_event": "EV-4fad0c42", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-19 → 2026-12-19）", "created_by": "rule"}
+{"from_event": "EV-e4bef791", "to_event": "EV-656208fc", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-10-15 → 2026-10-15）", "created_by": "rule"}
+{"from_event": "EV-656208fc", "to_event": "EV-27693f75", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-10-15 → 2026-10-16）", "created_by": "rule"}
+{"from_event": "EV-e7cc27c6", "to_event": "EV-146cd724", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-17 → 2026-12-18）", "created_by": "rule"}
+{"from_event": "EV-146cd724", "to_event": "EV-c04470b3", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-18 → 2026-12-18）", "created_by": "rule"}
+{"from_event": "EV-c04470b3", "to_event": "EV-27945d2b", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-18 → 2026-12-19）", "created_by": "rule"}
+{"from_event": "EV-bfafcdd2", "to_event": "EV-5540b82c", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-11-12 → 2026-11-12）", "created_by": "rule"}
+{"from_event": "EV-5540b82c", "to_event": "EV-120bb702", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-11-12 → 2026-11-13）", "created_by": "rule"}
+{"from_event": "EV-44a1e658", "to_event": "EV-51d4f825", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-16 → 2026-12-16）", "created_by": "rule"}
+{"from_event": "EV-51d4f825", "to_event": "EV-633fb351", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-16 → 2026-12-16）", "created_by": "rule"}
