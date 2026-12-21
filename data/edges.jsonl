@@ -3505,3 +3505,12 @@
 {"from_event": "EV-43f3e674", "to_event": "EV-3e7ff016", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-17 → 2026-12-20）", "created_by": "rule"}
 {"from_event": "EV-2465cf7f", "to_event": "EV-83489d7d", "relation": "same_actor_track", "basis": "同为 meituan 的动作，时间相邻（2026-06-05 → 2026-06-11）", "created_by": "rule"}
 {"from_event": "EV-1a7fd1c8", "to_event": "EV-edc7cf83", "relation": "same_actor_track", "basis": "同为 meituan 的动作，时间相邻（2026-12-18 → 2026-12-20）", "created_by": "rule"}
+{"from_event": "EV-7e2c444f", "to_event": "EV-f07d5730", "relation": "follows", "basis": "美图应用接入 Seedance 2.6 以 Seedance 2.6 的发布为前提，属该模型发布后的下游应用集成阶段。", "created_by": "llm"}
+{"from_event": "EV-dd5e76e0", "to_event": "EV-a62ec3f2", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-19 → 2026-12-20）", "created_by": "rule"}
+{"from_event": "EV-a62ec3f2", "to_event": "EV-f07d5730", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-20 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-f07d5730", "to_event": "EV-7e2c444f", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-21 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-27945d2b", "to_event": "EV-a9216b86", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-19 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-3e7ff016", "to_event": "EV-edc598f1", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-20 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-9026fc2e", "to_event": "EV-fa6b6f40", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-02-12 → 2026-02-12）", "created_by": "rule"}
+{"from_event": "EV-fa6b6f40", "to_event": "EV-be090b18", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-02-12 → 2026-03-10）", "created_by": "rule"}
+{"from_event": "EV-e16c4807", "to_event": "EV-76a93b54", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-18 → 2026-12-21）", "created_by": "rule"}
