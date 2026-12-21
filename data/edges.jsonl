@@ -3514,3 +3514,14 @@
 {"from_event": "EV-9026fc2e", "to_event": "EV-fa6b6f40", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-02-12 → 2026-02-12）", "created_by": "rule"}
 {"from_event": "EV-fa6b6f40", "to_event": "EV-be090b18", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-02-12 → 2026-03-10）", "created_by": "rule"}
 {"from_event": "EV-e16c4807", "to_event": "EV-76a93b54", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-18 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-2da20c8e", "to_event": "EV-514b5b19", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-18 → 2026-12-18）", "created_by": "rule"}
+{"from_event": "EV-514b5b19", "to_event": "EV-4fad0c42", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-18 → 2026-12-19）", "created_by": "rule"}
+{"from_event": "EV-a62ec3f2", "to_event": "EV-7e2c444f", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-20 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-7e2c444f", "to_event": "EV-f07d5730", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-21 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-f07d5730", "to_event": "EV-e4f97d0c", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-21 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-e4f97d0c", "to_event": "EV-706f3e09", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-21 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-edc598f1", "to_event": "EV-40c60f81", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-21 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-40c60f81", "to_event": "EV-379e1158", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-21 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-379e1158", "to_event": "EV-64b65876", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-21 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-76a93b54", "to_event": "EV-40a62ca7", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-21 → 2026-12-21）", "created_by": "rule"}
+{"from_event": "EV-edc7cf83", "to_event": "EV-b4ff8f1d", "relation": "same_actor_track", "basis": "同为 meituan 的动作，时间相邻（2026-12-20 → 2026-12-21）", "created_by": "rule"}
