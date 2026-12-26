@@ -3659,3 +3659,12 @@
 {"from_event": "EV-94511539", "to_event": "EV-b2eb1582", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-25 → 2026-12-25）", "created_by": "rule"}
 {"from_event": "EV-b2eb1582", "to_event": "EV-7f3c3010", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-25 → 2026-12-26）", "created_by": "rule"}
 {"from_event": "EV-9484bd6a", "to_event": "EV-aeeac03f", "relation": "same_actor_track", "basis": "同为 wechat 的动作，时间相邻（2026-12-24 → 2026-12-24）", "created_by": "rule"}
+{"from_event": "EV-514b5b19", "to_event": "EV-c26b6440", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-18 → 2026-12-18）", "created_by": "rule"}
+{"from_event": "EV-c26b6440", "to_event": "EV-4fad0c42", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-18 → 2026-12-19）", "created_by": "rule"}
+{"from_event": "EV-4284247e", "to_event": "EV-abd67ce6", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-25 → 2026-12-25）", "created_by": "rule"}
+{"from_event": "EV-abd67ce6", "to_event": "EV-6e497c23", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-25 → 2026-12-26）", "created_by": "rule"}
+{"from_event": "EV-6e497c23", "to_event": "EV-b238af5c", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-26 → 2026-12-26）", "created_by": "rule"}
+{"from_event": "EV-22e8afe4", "to_event": "EV-6ac74563", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-02 → 2026-12-02）", "created_by": "rule"}
+{"from_event": "EV-6ac74563", "to_event": "EV-d5ed2ee0", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-02 → 2026-12-04）", "created_by": "rule"}
+{"from_event": "EV-7f3c3010", "to_event": "EV-ad71dedb", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-26 → 2026-12-26）", "created_by": "rule"}
+{"from_event": "EV-63bd2d2c", "to_event": "EV-d48b581f", "relation": "same_actor_track", "basis": "同为 jd 的动作，时间相邻（2026-12-25 → 2026-12-25）", "created_by": "rule"}
