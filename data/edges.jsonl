@@ -3650,3 +3650,12 @@
 {"from_event": "EV-cde22c77", "to_event": "EV-052a0934", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-24 → 2026-12-25）", "created_by": "rule"}
 {"from_event": "EV-cd9b4ec9", "to_event": "EV-a82f11c3", "relation": "same_actor_track", "basis": "同为 kuaishou 的动作，时间相邻（2026-12-22 → 2026-12-25）", "created_by": "rule"}
 {"from_event": "EV-3641ae8b", "to_event": "EV-63bd2d2c", "relation": "same_actor_track", "basis": "同为 jd 的动作，时间相邻（2026-12-25 → 2026-12-25）", "created_by": "rule"}
+{"from_event": "EV-4284247e", "to_event": "EV-6e497c23", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-25 → 2026-12-26）", "created_by": "rule"}
+{"from_event": "EV-f9837e72", "to_event": "EV-417a6f0c", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-23 → 2026-12-25）", "created_by": "rule"}
+{"from_event": "EV-417a6f0c", "to_event": "EV-9b711787", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-25 → 2026-12-25）", "created_by": "rule"}
+{"from_event": "EV-45626979", "to_event": "EV-8184bb92", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-23 → 2026-12-23）", "created_by": "rule"}
+{"from_event": "EV-8184bb92", "to_event": "EV-2f5541a2", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-23 → 2026-12-25）", "created_by": "rule"}
+{"from_event": "EV-2f5541a2", "to_event": "EV-94511539", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-25 → 2026-12-25）", "created_by": "rule"}
+{"from_event": "EV-94511539", "to_event": "EV-b2eb1582", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-25 → 2026-12-25）", "created_by": "rule"}
+{"from_event": "EV-b2eb1582", "to_event": "EV-7f3c3010", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-25 → 2026-12-26）", "created_by": "rule"}
+{"from_event": "EV-9484bd6a", "to_event": "EV-aeeac03f", "relation": "same_actor_track", "basis": "同为 wechat 的动作，时间相邻（2026-12-24 → 2026-12-24）", "created_by": "rule"}
