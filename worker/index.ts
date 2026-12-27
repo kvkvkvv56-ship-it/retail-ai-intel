@@ -164,22 +164,28 @@ export default {
     // 运行公告独立于每天重建的 API 快照；不使用部署时的旧公告兜底。
     if (route === 'status/exa') {
       if (!env.DATA_REPO) return problem(503, 'status_unavailable')
-      try {
-        const source = `https://raw.githubusercontent.com/${env.DATA_REPO}/${env.DATA_REF || 'main'}/web/public/status/exa.json`
-        const r = await fetch(source, {
-          signal: AbortSignal.timeout(4000),
-          cf: { cacheTtl: 60, cacheEverything: true },
-        })
-        if (!r.ok) return problem(503, 'status_unavailable')
-        const data = await r.json() as { active?: unknown; observed_at?: unknown }
-        if (typeof data.active !== 'boolean' || typeof data.observed_at !== 'string')
-          return problem(503, 'status_unavailable')
-        return new Response(JSON.stringify({ active: data.active, observed_at: data.observed_at }), {
-          headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
-        })
-      } catch {
-        return problem(503, 'status_unavailable')
+      const ref = env.DATA_REF || 'main'
+      const file = 'web/public/status/exa.json'
+      const sources = [
+        `https://api.github.com/repos/${env.DATA_REPO}/contents/${file}?ref=${encodeURIComponent(ref)}`,
+        `https://raw.githubusercontent.com/${env.DATA_REPO}/${ref}/${file}`,
+      ]
+      for (const source of sources) {
+        try {
+          const r = await fetch(source, {
+            signal: AbortSignal.timeout(2400),
+            headers: { 'User-Agent': 'retail-ai-intel-status', Accept: 'application/vnd.github.raw+json' },
+            cf: { cacheTtlByStatus: { '200-299': 60, '400-599': 0 }, cacheEverything: true },
+          })
+          if (!r.ok) continue
+          const data = await r.json() as { active?: unknown; observed_at?: unknown }
+          if (typeof data.active !== 'boolean' || typeof data.observed_at !== 'string') continue
+          return new Response(JSON.stringify({ active: data.active, observed_at: data.observed_at }), {
+            headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
+          })
+        } catch { /* another read-only source may be available */ }
       }
+      return problem(503, 'status_unavailable')
     }
 
     // ---------------- 元信息 ----------------
