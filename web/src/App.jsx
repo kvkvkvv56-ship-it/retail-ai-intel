@@ -67,6 +67,65 @@ function useTabInk(active) {
   return { box, tabs, inked }
 }
 
+// 额度公告与事件库加载独立；公告接口异常不会阻碍历史事件浏览。
+function ExaNotice() {
+  const [status, setStatus] = useState(null)
+  const dialog = useRef(null)
+  const shown = useRef(null)
+  useEffect(() => {
+    let live = true
+    let pending = false
+    const refresh = async () => {
+      if (pending) return
+      pending = true
+      try {
+        const r = await fetch('/api/v1/status/exa', { cache: 'no-store', signal: AbortSignal.timeout(6000) })
+        if (!r.ok) return
+        const next = await r.json()
+        if (live && typeof next.active === 'boolean' && typeof next.observed_at === 'string')
+          setStatus(next)
+      } catch { /* 不影响主页面 */ }
+      finally { pending = false }
+    }
+    refresh()
+    const timer = window.setInterval(refresh, 5 * 60 * 1000)
+    window.addEventListener('focus', refresh)
+    return () => { live = false; window.clearInterval(timer); window.removeEventListener('focus', refresh) }
+  }, [])
+  useEffect(() => {
+    const el = dialog.current
+    if (!el || !status?.active) return
+    const id = status.observed_at
+    let dismissed = shown.current === id
+    try { dismissed ||= sessionStorage.getItem('exa-notice-dismissed') === id } catch {}
+    if (!dismissed && !el.open) {
+      shown.current = id
+      el.showModal()
+    }
+  }, [status])
+  if (!status?.active) return null
+  const dismiss = () => {
+    shown.current = status.observed_at
+    try { sessionStorage.setItem('exa-notice-dismissed', status.observed_at) } catch {}
+  }
+  return (
+    <>
+      <div className="exa-incident-bar" role="status">
+        <span><strong>搜索额度耗尽</strong> · 历史事件可正常查看</span>
+        <button type="button" className="exa-notice-link" onClick={() => dialog.current?.showModal()}>查看公告</button>
+      </div>
+      <dialog className="exa-notice-dialog" ref={dialog} aria-labelledby="exa-notice-title" aria-describedby="exa-notice-body" onClose={dismiss}>
+        <div className="exa-notice-label">运行公告</div>
+        <h2 id="exa-notice-title">搜索额度耗尽</h2>
+        <p id="exa-notice-body">本月 Exa 搜索额度耗尽，修复中。历史事件仍可正常查看，其他可用信源继续更新。</p>
+        <form method="dialog" className="exa-notice-actions">
+          <button className="exa-notice-confirm" autoFocus>继续浏览</button>
+        </form>
+      </dialog>
+    </>
+  )
+}
+
 export default function App() {
   const [meta, setMeta] = useState(null)
   const [run, setRun] = useState(null)
@@ -151,6 +210,7 @@ export default function App() {
           </Collapse>
         </div>
       </header>
+      <ExaNotice />
       {isOffline && (
         <div className="offline-bar">
           离线模式 · 接口暂不可用，正在显示构建时嵌入的快照。事件详情与定制简报需要联网。

@@ -161,6 +161,27 @@ export default {
     if (!m) return problem(404, 'not_found', `未知接口 ${p}`)
     const route = m[1].replace(/\/$/, '')
 
+    // 运行公告独立于每天重建的 API 快照；不使用部署时的旧公告兜底。
+    if (route === 'status/exa') {
+      if (!env.DATA_REPO) return problem(503, 'status_unavailable')
+      try {
+        const source = `https://raw.githubusercontent.com/${env.DATA_REPO}/${env.DATA_REF || 'main'}/web/public/status/exa.json`
+        const r = await fetch(source, {
+          signal: AbortSignal.timeout(4000),
+          cf: { cacheTtl: 60, cacheEverything: true },
+        })
+        if (!r.ok) return problem(503, 'status_unavailable')
+        const data = await r.json() as { active?: unknown; observed_at?: unknown }
+        if (typeof data.active !== 'boolean' || typeof data.observed_at !== 'string')
+          return problem(503, 'status_unavailable')
+        return new Response(JSON.stringify({ active: data.active, observed_at: data.observed_at }), {
+          headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
+        })
+      } catch {
+        return problem(503, 'status_unavailable')
+      }
+    }
+
     // ---------------- 元信息 ----------------
     if (route === 'meta' || route === 'sources' || route === 'reviews'
         || route === 'runs' || route === 'reports' || route === 'docs') {
