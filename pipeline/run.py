@@ -27,6 +27,7 @@ from pipeline import collect as C                                  # noqa: E402
 from pipeline import insight as IN                                 # noqa: E402
 from pipeline import process as PR                                 # noqa: E402
 from pipeline.llm import LLM                                       # noqa: E402
+from pipeline.exa_budget import used_exa_today                    # noqa: E402
 from pipeline.store import ROOT, Store                             # noqa: E402
 
 CONFIG_DIR = ROOT / "config"
@@ -394,7 +395,15 @@ def main() -> int:
     store.commit()
 
     print("\n[S0] 采集")
-    raw, cost, errors = stage_collect(cfg, srccfg, use_exa=not args.no_exa)
+    # 直接从本地 CLI 跑主数据集时也遵守当前账本中的日预算。
+    # CI 已经串行化并在 gate 阶段读取了主分支最新账本，此处是第二道防线。
+    use_exa = not args.no_exa
+    if use_exa and args.dataset == "ecommerce":
+        exa_run = used_exa_today(data_dir / "runs.jsonl", datetime.now(timezone.utc))
+        if exa_run is not None:
+            use_exa = False
+            print(f"  今日 Exa 已由 {exa_run} 尝试，继续免费通道")
+    raw, cost, errors = stage_collect(cfg, srccfg, use_exa=use_exa)
     print(f"  → 原始条目 {len(raw)}")
 
     print("\n[S1] 三层去重")

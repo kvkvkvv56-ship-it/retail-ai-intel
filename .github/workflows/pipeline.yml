@@ -2,9 +2,9 @@ name: 情报流水线
 
 # 每日两轮采集。北京时间 08:30 / 20:30（UTC 00:30 / 12:30）。
 #
-# 成本设计：Exa 每轮固定 $0.133（20 组查询，与返回量无关），RSS/RSSHub/直抓
-# 三条通道零成本。实测增量轮只新增 ~10 条，两轮都跑 Exa 是浪费。
-# 故：早场跑全通道，晚场只跑免费通道。Exa 月成本从 ~$8 降到 ~$4。
+# 成本设计：每天只允许一次 Exa 检索（以 UTC 自然日及实际查询记录为准）。
+# 首个实际执行的档位用全通道，另一档照常采集免费信源。调度迟到、档位
+# 倒序及手动触发都不能重复调用 Exa；额度耗尽时也不反复请求。
 #
 # 刻意只跑 Python：v1 的 CI 是被 `npm ci` 挂死 44 分钟烧满作业超时拖垮的，
 # 前端构建与部署已从关键路径上摘除，改为手动或独立 workflow。
@@ -25,7 +25,7 @@ on:
   workflow_dispatch:
     inputs:
       no_exa:
-        description: '跳过 Exa 通道（零成本，只跑免费信源）'
+        description: '跳过 Exa 通道（只跑免费信源；未勾选仍受每日一次额度限制）'
         type: boolean
         default: false
 
@@ -63,6 +63,7 @@ jobs:
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os, pathlib
           from datetime import datetime, timezone
+          from pipeline.exa_budget import used_exa_today
 
           # 判据是「本档今天服务过没有」，绝对量，不是「距上次运行几小时」。
           #
@@ -133,12 +134,13 @@ jobs:
               run = "true"
               why = f"{slot} 档今天还没服务过（今天已跑 {len(todays)} 轮），开跑"
 
-          # 晚场只跑免费通道，把每天一轮的 Exa 额度留给早场。
-          # 但若今天一轮都没跑过（早场整条被丢弃），晚场就得把全通道补上——
-          # 否则「schedule 丢一条」的代价从「晚几小时」变成「当天没有检索」。
-          # 一旦跑过一轮，后面的 pm 补位轮回到免费通道，Exa 每天仍最多一轮。
-          # 手动触发一律走全通道，由 inputs.no_exa 决定
-          no_exa = "true" if (event == "schedule" and slot == "pm" and todays) else "false"
+          # 检索预算与档位服务判定分离。晚场可能比早场先开跑；手动触发
+          # 也可能在任意档位之间发生。读取当天的实际查询次数（包含 HTTP
+          # 失败及 raw=0 的轮），而非已有采集轮数或档位。
+          exa_run = used_exa_today(p, now)
+          no_exa = "true" if exa_run is not None else "false"
+          if exa_run is not None:
+              why += f"；今日 Exa 已由 {exa_run} 尝试，本轮跳过 Exa"
 
           # 迟到多久按本档正式档算，而不是按触发它的那条补位 cron 算——
           # 使用者关心的是「数据比计划晚了多久」，不是「哪条 cron 发晚了」
