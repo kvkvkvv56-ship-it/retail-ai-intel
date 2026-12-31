@@ -3732,3 +3732,14 @@
 {"from_event": "EV-e7b564f0", "to_event": "EV-6476a08d", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-29 → 2026-12-30）", "created_by": "rule"}
 {"from_event": "EV-aeeac03f", "to_event": "EV-cb9bb500", "relation": "same_actor_track", "basis": "同为 wechat 的动作，时间相邻（2026-12-24 → 2026-12-25）", "created_by": "rule"}
 {"from_event": "EV-cb9bb500", "to_event": "EV-550dff05", "relation": "same_actor_track", "basis": "同为 wechat 的动作，时间相邻（2026-12-25 → 2026-12-29）", "created_by": "rule"}
+{"from_event": "EV-2da29fbb", "to_event": "EV-2e8b83fd", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-29 → 2026-12-29）", "created_by": "rule"}
+{"from_event": "EV-2e8b83fd", "to_event": "EV-4019b8cf", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-29 → 2026-12-29）", "created_by": "rule"}
+{"from_event": "EV-71cc4ceb", "to_event": "EV-f59ced77", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-29 → 2026-12-30）", "created_by": "rule"}
+{"from_event": "EV-f59ced77", "to_event": "EV-273f62a3", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-30 → 2026-12-31）", "created_by": "rule"}
+{"from_event": "EV-dce79dd0", "to_event": "EV-f8af3d9a", "relation": "same_actor_track", "basis": "同为 alibaba 的动作，时间相邻（2026-12-30 → 2026-12-31）", "created_by": "rule"}
+{"from_event": "EV-a5b5c478", "to_event": "EV-d4758bc2", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-29 → 2026-12-30）", "created_by": "rule"}
+{"from_event": "EV-d4758bc2", "to_event": "EV-e0fc9020", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-30 → 2026-12-30）", "created_by": "rule"}
+{"from_event": "EV-e268b16c", "to_event": "EV-a83e16b7", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-30 → 2026-12-30）", "created_by": "rule"}
+{"from_event": "EV-a83e16b7", "to_event": "EV-c96d68f4", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-30 → 2026-12-31）", "created_by": "rule"}
+{"from_event": "EV-c96d68f4", "to_event": "EV-482963a9", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-31 → 2026-12-31）", "created_by": "rule"}
+{"from_event": "EV-550dff05", "to_event": "EV-4fd14755", "relation": "same_actor_track", "basis": "同为 wechat 的动作，时间相邻（2026-12-29 → 2026-12-31）", "created_by": "rule"}
