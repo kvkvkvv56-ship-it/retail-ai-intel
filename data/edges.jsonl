@@ -3753,3 +3753,12 @@
 {"from_event": "EV-f8ef1b7a", "to_event": "EV-56f6a86f", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-14）", "created_by": "rule"}
 {"from_event": "EV-56f6a86f", "to_event": "EV-2cda8af8", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-15）", "created_by": "rule"}
 {"from_event": "EV-cf2abe85", "to_event": "EV-739814ca", "relation": "same_actor_track", "basis": "同为 meituan 的动作，时间相邻（2026-12-22 → 2026-12-31）", "created_by": "rule"}
+{"from_event": "EV-2e8b83fd", "to_event": "EV-5e7f1e38", "relation": "follows", "basis": "条目[0]的定价综述将 MAGI-2 列为下半年以低价抢占常规镜头市场的模型之一，说明 MAGI-2 的开源发布是条目[0]所述价格竞争格局的组成部分，时间上先有模型发布、后有定价格局变化。", "created_by": "llm"}
+{"from_event": "EV-273f62a3", "to_event": "EV-5e7f1e38", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2026-12-31 → 2027-01-01）", "created_by": "rule"}
+{"from_event": "EV-5e7f1e38", "to_event": "EV-2e8b83fd", "relation": "same_actor_track", "basis": "同为 ai_vendor 的动作，时间相邻（2027-01-01 → 2027-01-01）", "created_by": "rule"}
+{"from_event": "EV-d2200b4f", "to_event": "EV-10c11e2e", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-01 → 2026-12-01）", "created_by": "rule"}
+{"from_event": "EV-10c11e2e", "to_event": "EV-53f18d70", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-01 → 2026-12-04）", "created_by": "rule"}
+{"from_event": "EV-482963a9", "to_event": "EV-90bdd252", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-31 → 2026-12-31）", "created_by": "rule"}
+{"from_event": "EV-90bdd252", "to_event": "EV-c96d68f4", "relation": "same_actor_track", "basis": "同为 industry 的动作，时间相邻（2026-12-31 → 2026-12-31）", "created_by": "rule"}
+{"from_event": "EV-41a8d9e1", "to_event": "EV-56f6a86f", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-14）", "created_by": "rule"}
+{"from_event": "EV-56f6a86f", "to_event": "EV-937b1bc4", "relation": "same_actor_track", "basis": "同为 douyin 的动作，时间相邻（2026-12-14 → 2026-12-14）", "created_by": "rule"}
